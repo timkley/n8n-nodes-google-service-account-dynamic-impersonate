@@ -1,6 +1,7 @@
 import type {
 	ICredentialDataDecryptedObject,
 	ICredentialType,
+	Icon,
 	IHttpRequestOptions,
 	INodeProperties,
 } from 'n8n-workflow';
@@ -18,7 +19,7 @@ export class GoogleDynamicImpersonateApi implements ICredentialType {
 
 	displayName = 'Google Service Account (Dynamic Impersonate) API';
 
-	icon = 'file:Google.svg';
+	icon: Icon = 'file:Google.svg';
 
 	properties: INodeProperties[] = [
 		{
