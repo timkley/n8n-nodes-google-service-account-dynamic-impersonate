@@ -63,7 +63,7 @@
     "file-type": "21.3.4",
     "flatted": "3.4.4",
     "follow-redirects": "1.16.3",
-    "js-yaml": "4.3.2",
+    "js-yaml": "4.3.3",
     "jws": "3.2.3",
     "lodash": "4.18.1",
     "luxon": "2.5.2",
@@ -95,7 +95,7 @@
       "minimatch": "3.1.5"
     },
     "glob": {
-      ".": "14.0.6",
+      ".": "15.0.21",
       "minimatch": "11.0.31"
     },
     "normalize-package-data": {
